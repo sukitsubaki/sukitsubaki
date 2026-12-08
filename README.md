@@ -33,9 +33,9 @@ class SukisDevStats:
             "Discussions"   : 17,
         }
         self.activity_stats = {
-            "longest_commit_streak" : 4, # days
-            "preferred_coding_hour" : 21,
-            "total_days_active"     : 20,
+            "longest_commit_streak" : 5, # days
+            "preferred_coding_hour" : 23,
+            "total_days_active"     : 29,
         }
         self.profile_views = 652 # unique
 
