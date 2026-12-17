@@ -20,8 +20,8 @@ class SukisDevStats:
             "JavaScript" : "███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", #  7.56 %
             "Swift"      : "██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", #  5.43 %
         }
-        self.contribution_stats = { # sum: 520
-            "Commits"       : 247,
+        self.contribution_stats = { # sum: 530
+            "Commits"       : 257,
             "Issues": {
                 "Created"   : 69,
                 "Commented" : 163,
