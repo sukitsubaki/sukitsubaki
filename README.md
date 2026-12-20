@@ -12,13 +12,13 @@ A brief, code-based representation of me
 
 class SukisDevStats:
     def __init__(self):
-        self.language_stats = { # 787 files, 4.40 MB, dynamic weighting
-            "CSS"        : "███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 26.39 %
-            "Python"     : "█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 21.45 %
-            "HTML"       : "████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 20.88 %
-            "PHP"        : "████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 19.42 %
+        self.language_stats = { # 793 files, 4.43 MB, dynamic weighting
+            "CSS"        : "███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 26.36 %
+            "Python"     : "█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 21.94 %
+            "HTML"       : "████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 20.59 %
+            "PHP"        : "████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 19.28 %
             "JavaScript" : "███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", #  6.97 %
-            "Swift"      : "██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", #  4.89 %
+            "Swift"      : "██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", #  4.86 %
         }
         self.contribution_stats = { # sum: 530
             "Commits"       : 257,
@@ -35,7 +35,7 @@ class SukisDevStats:
         self.activity_stats = {
             "longest_commit_streak" : 5, # days
             "preferred_coding_hour" : 23,
-            "total_days_active"     : 32,
+            "total_days_active"     : 33,
         }
         self.profile_views = 652 # unique
 
