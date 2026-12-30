@@ -12,7 +12,7 @@ A brief, code-based representation of me
 
 class SukisDevStats:
     def __init__(self):
-        self.language_stats = { # 1429 files, 8.02 MB, dynamic weighting
+        self.language_stats = { # 1432 files, 8.04 MB, dynamic weighting
             "HTML"   : "████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 29.08 %
             "CSS"    : "███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 18.42 %
             "SCSS"   : "███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 17.77 %
