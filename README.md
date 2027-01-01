@@ -20,8 +20,8 @@ class SukisDevStats:
             "Python" : "█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 11.67 %
             "PHP"    : "████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░", # 10.05 %
         }
-        self.contribution_stats = { # sum: 533
-            "Commits"       : 260,
+        self.contribution_stats = { # sum: 544
+            "Commits"       : 271,
             "Issues": {
                 "Created"   : 69,
                 "Commented" : 163,
