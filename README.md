@@ -35,7 +35,7 @@ class SukisDevStats:
         self.activity_stats = {
             "longest_commit_streak" : 5, # days
             "preferred_coding_hour" : 23,
-            "total_days_active"     : 35,
+            "total_days_active"     : 38,
         }
         self.profile_views = 652 # unique
 
